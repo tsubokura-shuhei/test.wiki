@@ -50,6 +50,7 @@ button {
   background-color: white;
 }
 
+/*変更*/
 .toggleButon {
   position: relative;
   width: 60px;
