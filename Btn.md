@@ -1,3 +1,5 @@
+▼-------------------------------------------HTML-------------------------------------------▼
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -22,3 +24,52 @@
 </body>
 
 </html>
+
+▲-------------------------------------------HTML-------------------------------------------▲
+
+
+▼-------------------------------------------CSS-------------------------------------------▼
+
+ul.menu li {
+  display: block;
+  padding: 5px 20px;
+  width: 30%;
+  margin-bottom: 10px;
+  background: #599999;
+  color: #fff;
+  list-style: none;
+  text-align: left;
+  line-height: 2;
+  opacity: 0;
+  -webkit-transform: translateX(100%);
+  -ms-transform: translateX(100%);
+  transform: translateX(100%);
+  transition: all 1s;
+  -webkit-transition: all 1s;
+  -moz-transition: all 1s;
+}
+
+ul.menu li.active {
+  opacity: 1;
+  -webkit-transform: translateX(0);
+  -ms-transform: translateX(0);
+  transform: translateX(0);
+}
+
+▲-------------------------------------------CSS-------------------------------------------▲
+
+
+▼-------------------------------------------JS-------------------------------------------▼
+
+let list = document.querySelectorAll(".menu li");
+
+function show(lists) {
+  lists.classList.add("active");
+}
+
+list.forEach((lists, i) => {
+  setTimeout(show, 600 * i, lists);
+  console.log(lists);
+});
+
+▲-------------------------------------------JS-------------------------------------------▲
